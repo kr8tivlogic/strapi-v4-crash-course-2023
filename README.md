@@ -61,3 +61,4 @@ Feel free to check out the [Strapi GitHub repository](https://github.com/strapi/
 <sub>🤫 Psst! [Strapi is hiring](https://strapi.io/careers).</sub>
 # strapi-v4-crash-course-2023
 # strapi-v4-crash-course-2023
+# strapi-v4-crash-course-2023
